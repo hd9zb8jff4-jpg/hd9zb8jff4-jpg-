@@ -16,5 +16,5 @@ I love technology
 -My Portfolio
 
 ## Contacts
--GitHub: My Prifile
+-GitHub: My Profile
 -Email:ingakhajishvili621@icloud.com
